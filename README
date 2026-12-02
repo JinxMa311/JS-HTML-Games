@@ -1,0 +1,46 @@
+|%|---------------------------------------------------------------------------------------|%|
+|%| TITLE:          |FIRST|-|WEB|-|BASED|-|GAMES|-|IN|-|HTML|-|CSS|-|JAVASCRIPT|.         |%|
+|%| AUTHOR:                         Noah C Davison                                        |%|
+|%| Welcome to my first Games demo! I built 3 games for my course at Techtonica.          |%|
+|%|---------------------------------------------------------------------------------------|%|
+|%| OPTIONS FOR THIS DEMO INCLUDE: "?RIDDLE-ME-THIS?", "COINFLIP", AND "#BASH-THE-HASH#". |%| 
+|%|---------------------------------------------------------------------------------------|%|
+|%| [OPTION 1, "?RIDDLE-ME-THIS?"]: A game about guessing riddles, similar to the cave  ->|%|
+|%| scene from the hobbit, where Bilbo Baggins guesses riddles in order to escape from  ->|%|
+|%| Gollum with the One Ring. '*RANDOM*' riddles will be given to the player from a list. |%|
+|%|---------------------------------------------------------------------------------------|%|
+|%| [OPTION 2, "COINFLIP"]: A game about, well, flipping a coin. Useful for decisions,  ->|%|
+|%| especially if you have ADHD and can't decide between two options. Clicking a button ->|%|
+|%| will flip the coin, and an animation plays with either "heads" or "tails" showing.    |%|
+|%|---------------------------------------------------------------------------------------|%|
+|%| [OPTION 3, "#BASH-THE-HASH#"]: A game about '~hacking~', in the most hollywood of   ->|%|
+|%| styles. Your job is to guess, based on segments of a 'hash-code', the correct hash  ->|%|
+|%| to unlock a safe. Oh, and you're timed. I hope you love memorization! TeeHee! ~|>_<|~ |%|
+|%|---------------------------------------------------------------------------------------|%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
+|%| |%|
