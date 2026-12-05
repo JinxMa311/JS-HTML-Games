@@ -13,34 +13,12 @@
 |%| especially if you have ADHD and can't decide between two options. Clicking a button ->|%|
 |%| will flip the coin, and an animation plays with either "heads" or "tails" showing.    |%|
 |%|---------------------------------------------------------------------------------------|%|
-|%| [OPTION 3, "#BASH-THE-HASH#"]: A game about '~hacking~', in the most hollywood of   ->|%|
-|%| styles. Your job is to guess, based on segments of a 'hash-code', the correct hash  ->|%|
-|%| to unlock a safe. Oh, and you're timed. I hope you love memorization! TeeHee! ~|>_<|~ |%|
+|%| [OPTION 3, "#BASH-THE-HASH#"]: A game about '~hacking~', in the most hollywood sense. |%|
+|%| Guess a 4-digit number sequence until you crack the code! ~|>_<|~                     |%|
 |%|---------------------------------------------------------------------------------------|%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
-|%| |%|
+|%|                             MAIN SETUP/LAUNCH INSTRUCTIONS:                           |%|
+|%|---------------------------------------------------------------------------------------|%|
+|%| For each of the 3 games, simply opening the "_game-title_.html" file in a browser --> |%|
+|%| --> OR using the VSCODE integrated browser will open the game. For example:"CF.html", |%|
+|%| "RMT.html", "BTH.html" are the files you'd open in your browser of choice. ^_^        |%|
+|%|---------------------------------------------------------------------------------------|%|
