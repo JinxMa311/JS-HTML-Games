@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #121216;
+  color: #f4f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.game-card {
+  background-color: #1e1e26;
+  border: 1px solid #32323e;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #32323e;
+  padding-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #c084fc;
+}
+
+#score-display {
+  font-weight: bold;
+  color: #a1a1aa;
+}
+
+.riddle-box {
+  background-color: #15151b;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+#riddle-text {
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+#hint-text {
+  font-size: 0.9rem;
+  color: #fbbf24;
+  font-style: italic;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #3f3f4e;
+  background-color: #121216;
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #c084fc;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  flex: 1;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#submit-btn, #restart-btn {
+  background-color: #9333ea;
+  color: white;
+}
+
+#hint-btn {
+  background-color: #374151;
+  color: #f3f4f6;
+}
+
+#skip-btn {
+  background-color: #27272a;
+  color: #a1a1aa;
+}
+
+#feedback {
+  margin-top: 1.25rem;
+  font-weight: 600;
+  min-height: 1.5rem;
+}
+
+.correct {
+  color: #4ade80;
+}
+
+.wrong {
+  color: #f87171;
+}
+
+.hidden {
+  display: none;
+}
+
+#restart-btn {
+  width: 100%;
+  margin-top: 1rem;
+}
